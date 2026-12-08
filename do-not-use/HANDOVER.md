@@ -8,7 +8,7 @@
   France → France (10 services) and France → USA (4 services). Checked in the browser: four example parcels, desktop and
   mobile, no console errors.
 - **Docs:** `CLAUDE.md`, `VISION.md`, `COLLABORATION.md`, `CONVENTIONS.md`, `ROADMAP.md`, research notes, plan.
-- **Not a git repository yet.**
+- **Git:** local repository on `main` since 8 Dec 2026, no remote yet.
 
 ## Results of the example parcels (8 Dec 2026)
 
