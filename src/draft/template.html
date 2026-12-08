@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Parcel Advisor — draft</title>
+<meta name="claude:search" content="A clickable draft of a parcel advisor for sending packages from France within France or to the USA. You enter the item, its size and weight and the ways it can be packed, and it recommends a box and a carrier, comparing price, delivery days, insurance and US duties. Clean card layout with a form on the left and the recommendation, packing drawings, an options table and a cost-versus-days chart on the right. Also known as a shipping cost calculator or carrier comparison tool.">
+<style>
+/*FONTS*/
+/*STYLES*/
+</style>
+</head>
+<body>
+<div class="draft-bar"><b>Draft</b> — clickable wireframe with real carrier prices researched in December 2026. Nothing is saved, nothing is booked; every price is an estimate.</div>
+
+<header class="top">
+  <div class="top-in">
+    <div class="logo">
+      <div class="logo-mark" data-icon="package"></div>
+      <div><b>Parcel Advisor</b><span>Pack it smart, pick the right carrier — from France to France or the USA</span></div>
+    </div>
+    <div class="top-right">
+      <span class="pill gray" id="asof"></span>
+      <button class="btn sm ghost" id="annToggle" aria-pressed="false"><span data-icon="message-square-text" class="t-violet"></span>Show design notes</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="scenarios" id="scenarios"></div>
+  <div class="grid">
+    <section class="col-left" id="form" aria-label="Your parcel"></section>
+    <section class="col-right" id="results" aria-label="Recommendations" aria-live="polite"></section>
+  </div>
+</main>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+/*ICONS*/
+/*SCRIPTS*/
+</script>
+</body>
+</html>
