@@ -1,6 +1,6 @@
 # Plan — Parcel Advisor (configurator)
 
-> Status 8 Dec 2026: implemented as the clickable draft `configurator-draft.html`. This file explains the layout and
+> Status 8 Dec 2026: implemented as the clickable draft `docs/index.html`. This file explains the layout and
 > logic so the next step (feedback from Collin, then a usable tool) starts from the same picture.
 
 ## Screen

@@ -4,7 +4,7 @@
 
 ## Phase 0 — Clickable draft ✓ (8 Dec 2026)
 
-- Real design draft with the real engine and researched prices: `do-not-use/configurator-draft.html`.
+- Real design draft with the real engine and researched prices: `docs/index.html`.
 - Four example parcels: tajine to Atlanta as a gift, tajine to Atlanta sold, tajine to Lyon, book to Paris.
 
 ## Phase 1 — Check with Collin (next)

@@ -32,7 +32,10 @@ Background and the reasoning behind it: `VISION.md`. Next steps: `ROADMAP.md`.
 | `src/draft/engine.js` | Pure logic: box choice, billable weight, prices, insurance, US duty, dates, score, tips |
 | `src/draft/ui.js` | Renders form and results; no business logic |
 | `src/draft/styles.css`, `template.html` | immi.de look |
-| `scripts/build-draft.ts` | Builds the single self-contained file `do-not-use/configurator-draft.html` (fonts and Lucide icons inlined) |
+| `scripts/build-draft.ts` | Builds the single self-contained file `docs/index.html` (fonts and Lucide icons inlined) |
+
+Live page: https://immihenne.github.io/carrier-config-by-collin/ (GitHub Pages, `docs/` on `main`; repo
+`immihenne/carrier-config-by-collin`). Pushing to `main` updates it — only after Immanuel's OK.
 
 Build: `~/.bun/bin/bun scripts/build-draft.ts` — the icon and font packages are read from `~/Projects/immi-de/node_modules`.
 

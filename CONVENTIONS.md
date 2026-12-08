@@ -19,8 +19,9 @@
 
 ## Drafts
 
-- A draft is **one self-contained HTML file** in `do-not-use/` (`configurator-draft.html`): fonts and icons inlined,
-  works offline, opens by double-click.
+- The draft is **one self-contained HTML file**, `docs/index.html`: fonts, icons and all researched data inlined,
+  works offline, opens by double-click. GitHub Pages serves it from the `docs/` folder on `main` — pushing a rebuilt
+  file to `main` updates the live page.
 - It runs the **real engine on real researched data**, not lorem ipsum. A yellow "Draft" bar sits on top.
 - "Show design notes" reveals blue notes explaining decisions in place (`.ann`, shown with `body.show-ann`).
 - Built from `src/draft/*` by `~/.bun/bin/bun scripts/build-draft.ts`. Never edit the built file by hand.

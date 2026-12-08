@@ -4,11 +4,12 @@
 
 ## Status
 
-- **Done:** clickable design draft `do-not-use/configurator-draft.html` with the real engine and researched prices for
+- **Done:** clickable design draft `docs/index.html` with the real engine and researched prices for
   France → France (10 services) and France → USA (4 services). Checked in the browser: four example parcels, desktop and
   mobile, no console errors.
 - **Docs:** `CLAUDE.md`, `VISION.md`, `COLLABORATION.md`, `CONVENTIONS.md`, `ROADMAP.md`, research notes, plan.
-- **Git:** local repository on `main` since 8 Dec 2026, no remote yet.
+- **Git / live:** repo `immihenne/carrier-config-by-collin`, page served by GitHub Pages from `docs/` on `main`:
+  https://immihenne.github.io/carrier-config-by-collin/
 
 ## Results of the example parcels (8 Dec 2026)
 

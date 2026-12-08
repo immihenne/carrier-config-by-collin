@@ -4,9 +4,9 @@
 
 | File | What |
 |---|---|
+| (live page) | The built draft is `docs/index.html` in the project root, served by GitHub Pages |
 | `HANDOVER.md` | Current status, assumptions, open points — read this first when picking the work up |
 | `configurator-plan.md` | Plan for the advisor: screens, logic, data |
-| `configurator-draft.html` | The clickable design draft (built file — do not edit by hand) |
 | `research-france-domestic.md` | Prices and rules within France |
 | `research-france-usa.md` | Prices, customs and rules France → USA |
 | `archiv/` | Superseded notes |

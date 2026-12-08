@@ -1,7 +1,7 @@
-// Builds do-not-use/configurator-draft.html — one self-contained file (no CDN):
+// Builds docs/index.html — one self-contained file (no CDN), served by GitHub Pages:
 // inlines styles, data, engine, UI, the Lucide icons used and IBM Plex Sans (base64).
 // Run: bun scripts/build-draft.ts
-import { readFileSync, writeFileSync, existsSync } from "node:fs";
+import { readFileSync, writeFileSync, existsSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
 
 const root = join(import.meta.dir, "..");
@@ -44,6 +44,7 @@ html = html
   .replace("/*ICONS*/", () => `const ICONS=${JSON.stringify(icons)};`)
   .replace("/*SCRIPTS*/", () => js);
 
-const out = join(root, "do-not-use/configurator-draft.html");
+mkdirSync(join(root, "docs"), { recursive: true });
+const out = join(root, "docs/index.html");
 writeFileSync(out, html);
 console.log(`Wrote ${out} (${(html.length / 1024).toFixed(0)} KB, ${names.size} icons)`);
